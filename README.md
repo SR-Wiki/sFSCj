@@ -37,23 +37,23 @@ The framework addresses these problems with **single-frame FRC (sFRC)** and **si
   - Windows 10, ImageJ 1.54p with Java 21.0.7 (64-bit).
 
 ### Dependencies
-sFSCj uses ND4J, JavaCPP and OpenBLAS. The native runtime must match the operating system and CPU architecture.
+The sFSCJ Fiji plugin uses ND4J, JavaCPP and OpenBLAS. The native runtime must match the operating system and CPU architecture.
 
 ### Prebuilt plugin
 
-Download the build matching your platform using the direct links below:
+Download the build matching your platform using the links below. **These renamed JAR links will work only after the newly compiled `sFSCJ_-0.1.11.jar` files have been uploaded to the listed repository paths.**
 
 | Platform | Plugin | Runtime dependencies |
 | --- | --- | --- |
-| Windows x86_64 | [Plugin JAR](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-windows-x86_64/plugins/srFRCJ_-0.1.11.jar) | [jars.zip](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-windows-x86_64/jars.zip) |
-| Linux x86_64 | [Plugin JAR](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-linux-x86_64/plugins/srFRCJ_-0.1.11.jar) | [jars.zip](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-linux-x86_64/jars.zip) |
-| macOS Apple Silicon / ARM64 | [Plugin JAR](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-macosx-arm64/plugins/srFRCJ_-0.1.11.jar) | [jars.zip](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-macosx-arm64/jars.zip) |
+| Windows x86_64 | [Plugin JAR](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-windows-x86_64/plugins/sFSCJ_-0.1.11.jar) | [jars.zip](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-windows-x86_64/jars.zip) |
+| Linux x86_64 | [Plugin JAR](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-linux-x86_64/plugins/sFSCJ_-0.1.11.jar) | [jars.zip](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-linux-x86_64/jars.zip) |
+| macOS Apple Silicon / ARM64 | [Plugin JAR](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-macosx-arm64/plugins/sFSCJ_-0.1.11.jar) | [jars.zip](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-macosx-arm64/jars.zip) |
 
 > The Windows/Linux builds target the Java 8 workflow. The native Apple-Silicon build uses a newer ARM64 runtime stack and requires Java 11 or newer.
 
 ### Install into Fiji
 
-1. Close Fiji.
+1. Close Fiji. Remove an older `srFRCJ_-0.1.11.jar` from `Fiji.app/plugins/` if present, to prevent the old plugin and `sFSCJ` from being loaded together.
 2. Copy the downloaded plugin JAR into:
 
    ```text
@@ -86,7 +86,7 @@ Do not mix native JARs from different platforms.
 | macOS ARM64 | Java 11+ | `1.0.0-M2.1` | `1.5.7` | `0.3.19-1.5.7` |
 
 ### Build from source with Maven (optional)
-If you prefer to compile sFSCj rather than download the prebuilt plugin, clone the source repository and run the platform-specific Maven build. This is an **alternative installation option**.
+If you prefer to compile the sFSCJ Fiji plugin rather than download the prebuilt plugin, clone the source repository and run the platform-specific Maven build. This is an **alternative installation option**.
 
 From the Maven project root:
 
@@ -104,14 +104,16 @@ mvn -f pom-macos.xml clean package
 The corresponding build produces the plugin JAR and the Fiji-ready runtime directory:
 
 ```text
-target/srFRCJ_-0.1.11.jar
+target/sFSCJ_-0.1.11.jar
 
 target/fiji-windows-x86_64/jars/
 target/fiji-linux-x86_64/jars/
 target/fiji-macosx-arm64/jars/
 ```
 
-For release packaging, the platform-specific plugin JAR can be renamed to the matching release asset name shown above.
+On Windows, you can also run `build_sFSCJ_windows.bat` from the project root. It runs the Windows Maven build and copies the resulting `sFSCJ_-0.1.11.jar` into `target/fiji-windows-x86_64/plugins/` for local installation or release packaging.
+
+The four POM files (`pom.xml` and the three platform-specific POMs) now use the same artifact name, so `mvn package` creates `target/sFSCJ_-0.1.11.jar`. For the platform-specific downloadable layout referenced above, **copy** the generated JAR into the matching `target/fiji-<platform>/plugins/` folder before committing or publishing that build. The Maven build already prepares platform-specific dependency JARs under `target/fiji-<platform>/jars/`. Do not rename an old binary without recompiling: its embedded `plugins.config` would still register the old Fiji menu.
 
 ## Demo data
 

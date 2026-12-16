@@ -5,9 +5,9 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.HIT.weisongzhao</groupId>
-    <artifactId>srFRCJ_</artifactId>
+    <artifactId>sFSCJ_</artifactId>
     <version>0.1.11</version>
-    <name>sFSCj</name>
+    <name>sFSCJ</name>
     <description>ImageJ/Fiji implementation of sFRC, sFSC and srFRC.</description>
 
     <!--
@@ -142,7 +142,7 @@
     </dependencies>
 
     <build>
-        <finalName>srFRCJ_-0.1.11</finalName>
+        <finalName>${project.artifactId}-${project.version}</finalName>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>

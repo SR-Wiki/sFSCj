@@ -26,12 +26,12 @@ information regarding copyright ownership.
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.HIT.weisongzhao</groupId>        <!-- FIXME: Your organization groupId here -->
-	<artifactId>srFRCJ_</artifactId> <!-- FIXME: Your project artifactId here   -->
+	<artifactId>sFSCJ_</artifactId> <!-- FIXME: Your project artifactId here   -->
 	<version>0.1.11</version>
 
-	<name>PANELJ</name>                                                   <!-- FIXME: Your project name here          -->
-	<description>A Maven project implementing an ImageJ 1.x plugin.</description> <!-- FIXME: Your project description here   -->
-	<url>https://mycompany.com/imagej/process-pixels/</url>                       <!-- FIXME: Your project website here       -->
+	<name>sFSCJ</name>                                                   <!-- FIXME: Your project name here          -->
+	<description>Fiji/ImageJ plugin for single-acquisition sFRC, sFSC and srFRC resolution assessment.</description> <!-- FIXME: Your project description here   -->
+	<url>https://github.com/SR-Wiki/sFSCj</url>                       <!-- FIXME: Your project website here       -->
 	<inceptionYear>2025</inceptionYear>                                           <!-- FIXME: Your project starting year here -->
 	<organization>
 		<name>Harbin Institute of Technology</name>           <!-- FIXME: Your organization name here    -->
@@ -157,6 +157,7 @@ information regarding copyright ownership.
 
     <!-- Maven Enforcer: Ensures user has an up to date version of Maven before building -->
     <build>
+        <finalName>${project.artifactId}-${project.version}</finalName>
         <plugins>
 
             <plugin>

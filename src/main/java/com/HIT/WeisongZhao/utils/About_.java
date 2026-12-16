@@ -13,7 +13,7 @@ public class About_ extends JDialog implements PlugIn {
 	@Override
 	public void run(String arg) {
 		this.walk.fillAbout(
-		        "sFRC / sFSC single-acquisition resolution assessment",
+		        "sFSCJ — single-acquisition resolution assessment",
 		        " updated, v0.1.11",
 
 		        "sFRC: single-frame Fourier Ring Correlation."

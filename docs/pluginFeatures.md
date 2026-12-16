@@ -1,8 +1,8 @@
 # Plugin features & basic usage — sFSCj (Fiji/ImageJ)
 
-This page introduces the **basic settings dialogs** and typical outputs of the three sFSCj plugins. Optional controls are documented in [Advanced Parameters](advancedParameters.md). For installation, see the [main README](../README.md#installation).
+This page introduces the **basic settings dialogs** and typical outputs of the three sFSC analysis modes. Optional controls are documented in [Advanced Parameters](advancedParameters.md). For installation, see the [main README](../README.md#installation).
 
-Open an image or stack in Fiji and select a tool under **Plugins → srFRC**. All pixel and voxel spacings are entered in **nanometres (nm)** (for example, enter `60` for 60 nm). When available, Fiji **Image > Properties** supplies initial values for the Pixel Size fields; **values entered in the plugin dialog take precedence** and are used for calculation.
+Open an image or stack in Fiji and select a tool under **Plugins → sFSC**. All pixel and voxel spacings are entered in **nanometres (nm)** (for example, enter `60` for 60 nm). When available, Fiji **Image > Properties** supplies initial values for the Pixel Size fields; **values entered in the plugin dialog take precedence** and are used for calculation.
 
 ## sFRC — global 2D resolution
 
@@ -10,7 +10,7 @@ Open an image or stack in Fiji and select a tool under **Plugins → srFRC**. Al
 
 ![sFRC plugin demonstration — lower image](../img/sFRC-2.png)
 
-**Menu:** `Plugins → srFRC → sFRC`
+**Menu:** `Plugins → sFSCJ → sFRC`
 
 sFRC estimates global lateral resolution from one 2D image or two adjacent acquired frames. In single-frame mode, it generates complementary observations from the input image. The correlation curve for the current frame/pair is displayed automatically.
 
@@ -33,7 +33,7 @@ For very large 3D stacks, sFSC may stop before computation and request a smaller
 
 ![sFSC plugin demonstration — lower image](../img/sFSC-2.png)
 
-**Menu:** `Plugins → srFRC → sFSC`
+**Menu:** `Plugins → sFSCJ → sFSC`
 
 sFSC estimates lateral (**XY**) and axial (**Z**) resolution from a 3D volume or a pair of acquired volumes. **Directional resolution inference (DRI)** uses directional correlation cutoffs to infer axial resolution.
 
@@ -59,7 +59,7 @@ sFSC estimates lateral (**XY**) and axial (**Z**) resolution from a 3D volume or
 
 ![srFRC plugin demonstration — lower image](../img/srFRC-2.png)
 
-**Menu:** `Plugins → srFRC → srFRC - resolution mapping`
+**Menu:** `Plugins → sFSCJ → srFRC - resolution mapping`
 
 srFRC estimates spatially varying resolution by applying FRC to overlapping regions of a 2D image or image stack.
 
