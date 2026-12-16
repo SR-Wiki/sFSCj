@@ -1,8 +1,8 @@
-# srFRCj
+# sFSCj
 
 Fiji/ImageJ implementation of the single-acquisition sFRC/sFSC resolution-estimation framework.
 
-**Note: this repository is still in heavy development.** If you encounter any issues or unexpected behavior, please [file an issue](https://github.com/SR-Wiki/srFRCj/issues).
+**Note: this repository is still in heavy development.** If you encounter any issues or unexpected behavior, please [file an issue](https://github.com/SR-Wiki/sFSCj/issues).
 
 ## Publication
 
@@ -13,7 +13,7 @@ This repository accompanies the manuscript:
 Final bibliographic information and DOI will be added after publication.
 
 
-**Other implementations:** [MATLAB / srFRCm](https://github.com/SR-Wiki/srFRCm) · [Python / srFRCpy](https://github.com/SR-Wiki/srFRCpy)
+**Other implementations:** [MATLAB / sFSCm](https://github.com/SR-Wiki/sFSCm) · [Python / sFSCpy](https://github.com/SR-Wiki/sFSCpy)
 
 [Introduction](#introduction) · [Installation](#installation) · [Demo data](#demo-data) · [Basic parameters](#basic-parameters) · [Version](#version) · [Resources](#resources) · [License](#license)
 
@@ -37,7 +37,7 @@ The framework addresses these problems with **single-frame FRC (sFRC)** and **si
   - Windows 10, ImageJ 1.54p with Java 21.0.7 (64-bit).
 
 ### Dependencies
-srFRCJ uses ND4J, JavaCPP and OpenBLAS. The native runtime must match the operating system and CPU architecture.
+sFSCj uses ND4J, JavaCPP and OpenBLAS. The native runtime must match the operating system and CPU architecture.
 
 ### Prebuilt plugin
 
@@ -45,9 +45,9 @@ Download the build matching your platform using the direct links below:
 
 | Platform | Plugin | Runtime dependencies |
 | --- | --- | --- |
-| Windows x86_64 | [Plugin JAR](https://github.com/SR-Wiki/srFRCj/raw/refs/heads/main/target/fiji-windows-x86_64/plugins/srFRCJ_-0.1.11.jar) | [jars.zip](https://github.com/SR-Wiki/srFRCj/raw/refs/heads/main/target/fiji-windows-x86_64/jars.zip) |
-| Linux x86_64 | [Plugin JAR](https://github.com/SR-Wiki/srFRCj/raw/refs/heads/main/target/fiji-linux-x86_64/plugins/srFRCJ_-0.1.11.jar) | [jars.zip](https://github.com/SR-Wiki/srFRCj/raw/refs/heads/main/target/fiji-linux-x86_64/jars.zip) |
-| macOS Apple Silicon / ARM64 | [Plugin JAR](https://github.com/SR-Wiki/srFRCj/raw/refs/heads/main/target/fiji-macosx-arm64/plugins/srFRCJ_-0.1.11.jar) | [jars.zip](https://github.com/SR-Wiki/srFRCj/raw/refs/heads/main/target/fiji-macosx-arm64/jars.zip) |
+| Windows x86_64 | [Plugin JAR](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-windows-x86_64/plugins/srFRCJ_-0.1.11.jar) | [jars.zip](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-windows-x86_64/jars.zip) |
+| Linux x86_64 | [Plugin JAR](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-linux-x86_64/plugins/srFRCJ_-0.1.11.jar) | [jars.zip](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-linux-x86_64/jars.zip) |
+| macOS Apple Silicon / ARM64 | [Plugin JAR](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-macosx-arm64/plugins/srFRCJ_-0.1.11.jar) | [jars.zip](https://github.com/SR-Wiki/sFSCj/raw/refs/heads/main/target/fiji-macosx-arm64/jars.zip) |
 
 > The Windows/Linux builds target the Java 8 workflow. The native Apple-Silicon build uses a newer ARM64 runtime stack and requires Java 11 or newer.
 
@@ -86,7 +86,7 @@ Do not mix native JARs from different platforms.
 | macOS ARM64 | Java 11+ | `1.0.0-M2.1` | `1.5.7` | `0.3.19-1.5.7` |
 
 ### Build from source with Maven (optional)
-If you prefer to compile srFRCJ rather than download the prebuilt plugin, clone the source repository and run the platform-specific Maven build. This is an **alternative installation option**.
+If you prefer to compile sFSCj rather than download the prebuilt plugin, clone the source repository and run the platform-specific Maven build. This is an **alternative installation option**.
 
 From the Maven project root:
 
@@ -117,12 +117,12 @@ For release packaging, the platform-specific plugin JAR can be renamed to the ma
 
 Download the shared Fiji example data:
 
-[**Download example_data.zip**](https://github.com/SR-Wiki/srFRCj/releases/download/v1.0/example_data.zip)
+[**Download example_data.zip**](https://github.com/SR-Wiki/sFSCj/releases/download/v1.0/example_data.zip)
 
 Extract it into the cloned repository root:
 
 ```text
-srFRCj/
+sFSCj/
 ├── docs/
 ├── img/
 ├── example_data/
@@ -167,7 +167,7 @@ The Fiji plugin exposes a separate first-step dialog for each analysis mode. The
 
 Advanced controls for **sFRC**, **sFSC/DRI**, and **srFRC** are documented separately in [docs/advancedParameters.md](docs/advancedParameters.md).
 
-> **Reference implementation:** For computational efficiency and numerical accuracy, the [MATLAB implementation (srFRCm)](https://github.com/SR-Wiki/srFRCm) is the reference. When comparing implementations or investigating discrepancies, use MATLAB results and execution times as the baseline. Python and Java may differ in numerical output and runtime performance.
+> **Reference implementation:** For computational efficiency and numerical accuracy, the [MATLAB implementation (sFSCm)](https://github.com/SR-Wiki/sFSCm) is the reference. When comparing implementations or investigating discrepancies, use MATLAB results and execution times as the baseline. Python and Java may differ in numerical output and runtime performance.
 
 ## Version
 
@@ -176,10 +176,10 @@ Advanced controls for **sFRC**, **sFSC/DRI**, and **srFRC** are documented separ
 ## Resources
 
 - [Advanced parameters](docs/advancedParameters.md)
-- [MATLAB implementation — srFRCm](https://github.com/SR-Wiki/srFRCm)
-- [Python implementation — srFRCpy](https://github.com/SR-Wiki/srFRCpy)
-- [srFRCJ Wiki](https://github.com/SR-Wiki/srFRCj/wiki/)
+- [MATLAB implementation — sFSCm](https://github.com/SR-Wiki/sFSCm)
+- [Python implementation — sFSCpy](https://github.com/SR-Wiki/sFSCpy)
+- [sFSCj Wiki](https://github.com/SR-Wiki/sFSCj/wiki/)
 - [Related rolling-FRC publication](https://doi.org/10.1038/s41377-023-01321-0)
 
-## Open source [srFRC](https://github.com/SR-Wiki/srFRCj)
+## Open source [sFSC](https://github.com/SR-Wiki/sFSCj)
 This software and corresponding methods can only be used for **non-commercial** use, and they are under Open Data Commons Open Database License v1.0.

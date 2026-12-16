@@ -67,7 +67,7 @@ public class sFRC extends JDialog implements PlugIn {
         gd.addChoice("If SingleFrame", trueFalse, "true");
         gd.addChoice("Threshold", thresholds, "1/7 hard threshold");
         gd.addChoice("Advanced Settings", trueFalse, "false");
-        gd.addHelp("https://github.com/SR-Wiki/srFRCJ");
+        gd.addHelp("https://github.com/SR-Wiki/sFSCj");
         PluginDialogStyle.apply(gd, false);
         gd.showDialog();
 

@@ -70,12 +70,12 @@ public class About_ extends JDialog implements PlugIn {
 		        + " in super-resolution fluorescence microscopy."
 
 		        + "<br><br><b>Open source:</b>"
-		        + "<br>Fiji/ImageJ: https://github.com/SR-Wiki/srFRCJ"
-		        + "<br>MATLAB: https://github.com/SR-Wiki/srFRCM"
-		        + "<br>Python: https://github.com/SR-Wiki/srFRCpy"
+		        + "<br>Fiji/ImageJ: https://github.com/SR-Wiki/sFSCj"
+		        + "<br>MATLAB: https://github.com/SR-Wiki/sFSCm"
+		        + "<br>Python: https://github.com/SR-Wiki/sFSCpy"
 
 		        + "<br><br><b>Example data:</b>"
-		        + "<br>https://github.com/SR-Wiki/srFRCJ/releases/latest/download/example_data.zip"
+		        + "<br>https://github.com/SR-Wiki/sFSCj/releases/latest/download/example_data.zip"
 
 		        + "<br><br><b>Note:</b>"
 		        + "<br>The reported resolution is an image-based estimate of statistically"

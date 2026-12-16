@@ -85,7 +85,7 @@ public class sFSC extends JDialog implements PlugIn{
 		gd.addNumericField("Pixel Size (Z)", dialogZPixelSize, 2, 5, "(nm)");
 		gd.addChoice("Threshold", thresholds, "1/7 hard threshold");
 		gd.addChoice("Advanced Settings", trueFalse, "false");
-        gd.addHelp("https://github.com/SR-Wiki/srFRCJ");
+        gd.addHelp("https://github.com/SR-Wiki/sFSCj");
         // GenericDialog#getChoices() may return a raw Vector in ImageJ 1.x.
         // Explicitly use AWT Choice so this also compiles against older APIs.
         final java.awt.Choice singleFrameChoice =

@@ -7,7 +7,7 @@
     <groupId>com.HIT.weisongzhao</groupId>
     <artifactId>srFRCJ_</artifactId>
     <version>0.1.11</version>
-    <name>srFRCJ</name>
+    <name>sFSCj</name>
     <description>ImageJ/Fiji implementation of sFRC, sFSC and srFRC.</description>
 
     <!--

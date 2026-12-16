@@ -4,7 +4,7 @@ import ij.IJ;
 import ij.ImagePlus;
 
 /**
- * Small, user-facing robustness helpers shared by the srFRCJ entry points.
+ * Small, user-facing robustness helpers shared by the sFSCj entry points.
  *
  * These checks intentionally focus on parameters controlled by the user or on
  * algorithm-specific conditions that Fiji/ImageJ does not already report. They

@@ -86,7 +86,7 @@ public class srFRCConcurrent extends JDialog implements PlugIn {
         gd.addChoice("Threshold", thresholds, "3-sigma");
         gd.addMessage("The background threshold is estimated automatically by default.");
         gd.addChoice("Advanced Settings", trueFalse, "false");
-        gd.addHelp("https://github.com/SR-Wiki/srFRCJ");
+        gd.addHelp("https://github.com/SR-Wiki/sFSCj");
         PluginDialogStyle.apply(gd, false);
         gd.showDialog();
 

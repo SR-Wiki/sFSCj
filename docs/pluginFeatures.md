@@ -1,6 +1,6 @@
-# Plugin features & basic usage — srFRCJ (Fiji/ImageJ)
+# Plugin features & basic usage — sFSCj (Fiji/ImageJ)
 
-This page introduces the **basic settings dialogs** and typical outputs of the three srFRCJ plugins. Optional controls are documented in [Advanced Parameters](advancedParameters.md). For installation, see the [main README](../README.md#installation).
+This page introduces the **basic settings dialogs** and typical outputs of the three sFSCj plugins. Optional controls are documented in [Advanced Parameters](advancedParameters.md). For installation, see the [main README](../README.md#installation).
 
 Open an image or stack in Fiji and select a tool under **Plugins → srFRC**. All pixel and voxel spacings are entered in **nanometres (nm)** (for example, enter `60` for 60 nm). When available, Fiji **Image > Properties** supplies initial values for the Pixel Size fields; **values entered in the plugin dialog take precedence** and are used for calculation.
 
